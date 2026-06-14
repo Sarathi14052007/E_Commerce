@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <rect width="800" height="600" fill="#4a3728"/>
+  <defs>
+    <linearGradient id="shinewingtipderby" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fff" stop-opacity="0.1"/>
+      <stop offset="100%" stop-color="#000" stop-opacity="0.15"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(200, 180) scale(1.2)">
+    <path d="M30 120 Q30 80 80 70 L200 55 Q280 50 320 70 L380 90 Q400 100 400 120 L400 140 Q400 160 370 165 L80 165 Q30 165 30 140 Z" fill="#6e4f2a" stroke="#000" stroke-opacity="0.2" stroke-width="1"/>
+    <path d="M80 70 Q100 60 130 58 L200 55" fill="none" stroke="#000" stroke-opacity="0.15" stroke-width="2"/>
+    <ellipse cx="120" cy="130" rx="40" ry="20" fill="url(#shinewingtipderby)"/>
+    <rect x="30" y="155" width="370" height="12" rx="4" fill="#6e4f2a" stroke="#000" stroke-opacity="0.2"/>
+  </g>
+  <text x="400" y="480" text-anchor="middle" font-family="Georgia, serif" font-size="22" fill="#b8956a" opacity="0.7" letter-spacing="4">Wingtip derby</text>
+  <text x="400" y="520" text-anchor="middle" font-family="Georgia, serif" font-size="14" fill="#b8956a" opacity="0.4" letter-spacing="6">HERITAGE FOOTWEAR</text>
+</svg>
